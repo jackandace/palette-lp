@@ -1,206 +1,595 @@
-<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Bebas+Neue&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ボンボンドロップシール OEM製造 | Palette Products Company</title>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@700;900&family=Bebas+Neue&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
 <style>
-
-:root{--pk:#F4A7C0;--pkd:#E07898;--mt:#A8DEC8;--mtd:#6FC4A4;--lm:#F9E46A;--lv:#C8AADC;--pc:#FBCBA8;--sk:#A8D8F0;--wh:#FEFCFF;--ink:#2A1F35;--inks:#5A4A68;--candy:linear-gradient(135deg,#F4A7C0,#C8AADC,#A8DEC8);}
+:root{--pk:#F4A7C0;--pkd:#E07898;--mt:#A8DEC8;--lm:#F9E46A;--lv:#C8AADC;--ink:#1A1612;--inks:#5A4A68;--gold:#C9A96E;--cream:#F7F3EE;--wh:#FEFCFF;--ll:#E5DDD6;}
 *{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
 body{font-family:'Noto Sans JP',sans-serif;background:var(--wh);color:var(--ink);overflow-x:hidden;}
-nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px 40px;display:flex;align-items:center;justify-content:space-between;background:rgba(254,252,255,.9);backdrop-filter:blur(16px);border-bottom:2px solid var(--pk);}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px 48px;display:flex;align-items:center;justify-content:space-between;background:rgba(254,252,255,.94);backdrop-filter:blur(16px);border-bottom:2px solid var(--pk);}
 .nb{display:flex;flex-direction:column;line-height:1.1;}.nb-m{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.1em;}.nb-s{font-size:8px;letter-spacing:.2em;color:var(--pkd);}
-nav ul{display:flex;gap:28px;list-style:none;}nav ul a{font-size:11px;letter-spacing:.15em;text-decoration:none;color:var(--inks);font-weight:500;}nav ul a:hover{color:var(--pkd);}
-.ncta{background:var(--pk);color:#fff;border:none;font-family:'Noto Sans JP',sans-serif;font-size:11px;letter-spacing:.15em;padding:10px 22px;font-weight:700;cursor:pointer;border-radius:999px;transition:background .2s;}.ncta:hover{background:var(--pkd);}
-.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;padding:120px 40px 80px;text-align:center;}
-.blob{position:absolute;border-radius:50%;filter:blur(80px);opacity:.5;animation:bf 8s ease-in-out infinite;}
-.b1{width:500px;height:500px;background:var(--pk);top:-100px;left:-100px;}.b2{width:400px;height:400px;background:var(--mt);top:200px;right:-80px;animation-delay:2s;}.b3{width:350px;height:350px;background:var(--lm);bottom:-60px;left:30%;animation-delay:4s;}.b4{width:300px;height:300px;background:var(--lv);top:100px;left:40%;animation-delay:1s;}
-@keyframes bf{0%,100%{transform:translate(0,0) scale(1);}33%{transform:translate(20px,-20px) scale(1.05);}66%{transform:translate(-15px,15px) scale(.97);}}
-.hc{position:relative;z-index:2;max-width:780px;}
-.badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:2px solid var(--pk);border-radius:999px;padding:6px 18px;font-size:11px;letter-spacing:.2em;color:var(--pkd);font-weight:700;margin-bottom:28px;animation:fu .8s ease both;}
-.bdot{width:8px;height:8px;border-radius:50%;background:var(--pkd);animation:pulse 1.5s ease infinite;}
-@keyframes pulse{0%,100%{transform:scale(1);}50%{transform:scale(1.4);}}
-h1{font-family:'Zen Maru Gothic',sans-serif;font-size:clamp(44px,8vw,88px);font-weight:900;line-height:1.05;margin-bottom:8px;animation:fu .8s .1s ease both;}
-.ha{background:var(--candy);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block;}
-.hsub{font-size:clamp(13px,2vw,18px);color:var(--inks);margin-bottom:12px;letter-spacing:.08em;animation:fu .8s .2s ease both;}
-.hdesc{font-size:13px;line-height:2;color:var(--inks);margin-bottom:40px;animation:fu .8s .3s ease both;}
-.drops{display:flex;gap:14px;justify-content:center;margin-bottom:40px;animation:fu .8s .35s ease both;flex-wrap:wrap;}
-.drop{width:68px;height:68px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:30px;box-shadow:0 8px 24px rgba(0,0,0,.12);animation:df 3s ease-in-out infinite;position:relative;}
-.drop::after{content:'';position:absolute;top:8px;left:13px;width:16px;height:9px;background:rgba(255,255,255,.5);border-radius:50%;transform:rotate(-30deg);}
-.d1{background:linear-gradient(135deg,#F9BCCE,#F07898);}.d2{background:linear-gradient(135deg,#B8F0D8,#6FC4A4);animation-delay:.4s;}.d3{background:linear-gradient(135deg,#FBF090,#E8C840);animation-delay:.8s;}.d4{background:linear-gradient(135deg,#DCC8F0,#A880C8);animation-delay:1.2s;}.d5{background:linear-gradient(135deg,#B8E8FC,#68B8E8);animation-delay:1.6s;}.d6{background:linear-gradient(135deg,#FBCBA8,#E89870);animation-delay:2s;}
-@keyframes df{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
-.hbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;animation:fu .8s .45s ease both;}
-.bm{background:var(--pkd);color:#fff;border:none;font-family:'Noto Sans JP',sans-serif;font-size:14px;font-weight:700;letter-spacing:.1em;padding:15px 36px;border-radius:999px;cursor:pointer;box-shadow:0 8px 24px rgba(224,120,152,.4);transition:all .3s;}.bm:hover{transform:translateY(-3px);}
-.bs{background:#fff;color:var(--ink);border:2px solid var(--ink);font-family:'Noto Sans JP',sans-serif;font-size:14px;font-weight:500;letter-spacing:.1em;padding:13px 36px;border-radius:999px;cursor:pointer;transition:all .3s;}.bs:hover{background:var(--ink);color:#fff;}
-@keyframes fu{from{opacity:0;transform:translateY(24px);}to{opacity:1;transform:translateY(0);}}
-.ticker{background:var(--ink);color:#fff;padding:13px 0;overflow:hidden;white-space:nowrap;}
-.ti{display:inline-flex;animation:tk 20s linear infinite;}
-.titem{display:inline-flex;align-items:center;gap:14px;padding:0 28px;font-size:12px;letter-spacing:.2em;font-weight:500;}.tsep{color:var(--pk);font-size:15px;}
-@keyframes tk{from{transform:translateX(0);}to{transform:translateX(-50%);}}
-.sec{padding:90px 40px;}.si{max-width:1100px;margin:0 auto;}
-.lp{display:inline-flex;align-items:center;gap:8px;background:var(--pk);color:#fff;border-radius:999px;padding:6px 18px;font-size:10px;letter-spacing:.25em;font-weight:700;margin-bottom:18px;}
-h2{font-family:'Zen Maru Gothic',sans-serif;font-size:clamp(26px,4vw,48px);font-weight:900;line-height:1.2;margin-bottom:14px;}
-.sb{font-size:13px;line-height:2.1;color:var(--inks);max-width:540px;}
-.fg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;}
-.fc{background:#fff;border-radius:22px;padding:36px 28px;text-align:center;border:2px solid transparent;transition:all .3s;}.fc:hover{transform:translateY(-7px);border-color:var(--pk);box-shadow:0 18px 44px rgba(244,167,192,.22);}
-.fi{font-size:52px;margin-bottom:18px;display:block;}.ft{font-family:'Zen Maru Gothic',sans-serif;font-size:17px;font-weight:700;margin-bottom:10px;}.fd{font-size:12px;line-height:2;color:var(--inks);}
-#spec{background:linear-gradient(160deg,#FEF0F6 0%,#F0FAF5 100%);}
-.sg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;margin-top:50px;}
-.sv{display:flex;align-items:center;justify-content:center;}
-.scb{width:300px;height:300px;border-radius:50%;background:#fff;box-shadow:0 20px 56px rgba(244,167,192,.18);display:flex;align-items:center;justify-content:center;position:relative;}
-.sdr{position:absolute;width:100%;height:100%;}
-.rd{position:absolute;width:50px;height:50px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 4px 14px rgba(0,0,0,.1);}
-.rd::after{content:'';position:absolute;top:5px;left:9px;width:12px;height:7px;background:rgba(255,255,255,.5);border-radius:50%;transform:rotate(-30deg);}
-.rd1{background:linear-gradient(135deg,#F9BCCE,#F07898);top:-24px;left:50%;transform:translateX(-50%);}.rd2{background:linear-gradient(135deg,#B8F0D8,#6FC4A4);top:9%;right:-24px;}.rd3{background:linear-gradient(135deg,#FBF090,#E8C840);bottom:9%;right:-24px;}.rd4{background:linear-gradient(135deg,#DCC8F0,#A880C8);bottom:-24px;left:50%;transform:translateX(-50%);}.rd5{background:linear-gradient(135deg,#B8E8FC,#68B8E8);bottom:9%;left:-24px;}.rd6{background:linear-gradient(135deg,#FBCBA8,#E89870);top:9%;left:-24px;}
-.sce{font-size:68px;}
-.sl{list-style:none;display:flex;flex-direction:column;gap:14px;}
-.si2{display:flex;gap:14px;align-items:flex-start;background:#fff;border-radius:14px;padding:18px 22px;box-shadow:0 4px 14px rgba(0,0,0,.05);transition:transform .2s;}.si2:hover{transform:translateX(7px);}
-.sd{width:11px;height:11px;border-radius:50%;flex-shrink:0;margin-top:5px;}.sit{font-size:12px;font-weight:700;margin-bottom:3px;}.six{font-size:12px;line-height:1.8;color:var(--inks);}
-#flow{background:var(--wh);}
-.fs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:50px;position:relative;}
-.fs::before{content:'';position:absolute;top:46px;left:12.5%;right:12.5%;height:2px;background:repeating-linear-gradient(90deg,var(--pk) 0,var(--pk) 8px,transparent 8px,transparent 16px);z-index:0;}
-.fst{text-align:center;padding:0 14px;position:relative;z-index:1;}
-.fnw{width:92px;height:92px;border-radius:50%;background:#fff;border:3px solid var(--pk);display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto 20px;box-shadow:0 8px 22px rgba(244,167,192,.28);transition:transform .3s;}.fst:hover .fnw{transform:scale(1.1);}
-.fn{font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--pkd);line-height:1;}.fic{font-size:18px;}.ftt{font-family:'Zen Maru Gothic',sans-serif;font-size:14px;font-weight:700;margin-bottom:7px;}.ftx{font-size:12px;line-height:1.9;color:var(--inks);}
-#lineup{background:linear-gradient(160deg,#FEF0F6 0%,#F5F0FF 100%);}
-.lg{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:50px;}
-.lc{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 8px 28px rgba(0,0,0,.07);transition:all .3s;}.lc:hover{transform:translateY(-7px);}
-.lct{height:150px;display:flex;align-items:center;justify-content:center;}
-.lcd{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;padding:18px;}
-.ld{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:0 4px 10px rgba(0,0,0,.1);position:relative;}
-.ld::after{content:'';position:absolute;top:4px;left:8px;width:10px;height:6px;background:rgba(255,255,255,.5);border-radius:50%;transform:rotate(-30deg);}
-.lcb{padding:20px;}.lcs{font-size:9px;letter-spacing:.25em;color:var(--pkd);font-weight:700;text-transform:uppercase;margin-bottom:6px;}.lcn{font-family:'Zen Maru Gothic',sans-serif;font-size:17px;font-weight:900;margin-bottom:6px;}.lcdesc{font-size:12px;line-height:1.9;color:var(--inks);}
-.ltag{display:inline-block;margin-top:10px;background:var(--pk);color:#fff;font-size:9px;letter-spacing:.15em;padding:3px 10px;border-radius:999px;font-weight:700;}
-#faq{background:linear-gradient(160deg,#F5F0FF 0%,#F0FAF5 100%);}
-.fl{margin-top:50px;display:flex;flex-direction:column;gap:10px;}
-.fi2{background:#fff;border-radius:14px;overflow:hidden;border:2px solid transparent;transition:border-color .2s;}.fi2.open{border-color:var(--pk);}
-.fq{display:flex;align-items:center;justify-content:space-between;padding:18px 26px;cursor:pointer;gap:14px;}
-.fql{display:flex;align-items:center;gap:13px;}.fqi{width:30px;height:30px;border-radius:50%;background:var(--pk);color:#fff;font-weight:900;font-size:13px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}.fqt{font-size:13px;font-weight:700;}
-.far2{font-size:17px;color:var(--pkd);transition:transform .3s;flex-shrink:0;}.fi2.open .far2{transform:rotate(180deg);}
-.fa2{padding:0 26px 0 69px;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;font-size:13px;line-height:2;color:var(--inks);}.fi2.open .fa2{max-height:180px;padding:0 26px 20px 69px;}
-#cta{background:var(--ink);text-align:center;padding:90px 40px;position:relative;overflow:hidden;}
-.cblobs{position:absolute;inset:0;pointer-events:none;}.cb{position:absolute;border-radius:50%;filter:blur(80px);opacity:.18;}
-.cb1{width:380px;height:380px;background:var(--pk);top:-80px;left:-80px;}.cb2{width:320px;height:320px;background:var(--mt);bottom:-60px;right:-60px;}.cb3{width:280px;height:280px;background:var(--lv);top:50%;left:50%;transform:translate(-50%,-50%);}
-.ctt{font-family:'Zen Maru Gothic',sans-serif;font-size:clamp(30px,5vw,58px);font-weight:900;color:#fff;position:relative;z-index:1;margin-bottom:14px;}
-.ctt span{background:var(--candy);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
-.csub{font-size:13px;color:rgba(255,255,255,.65);margin-bottom:40px;position:relative;z-index:1;line-height:2;}
-.cbtns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
-.cm{background:var(--pk);color:#fff;border:none;font-family:'Noto Sans JP',sans-serif;font-size:14px;font-weight:700;letter-spacing:.1em;padding:17px 44px;border-radius:999px;cursor:pointer;box-shadow:0 8px 28px rgba(244,167,192,.4);transition:all .3s;}.cm:hover{transform:translateY(-4px);}
-.cs{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.35);font-family:'Noto Sans JP',sans-serif;font-size:14px;font-weight:500;letter-spacing:.1em;padding:15px 44px;border-radius:999px;cursor:pointer;transition:all .3s;}.cs:hover{border-color:#fff;background:rgba(255,255,255,.1);}
-footer{background:#1E1428;color:rgba(255,255,255,.55);padding:44px 40px 28px;text-align:center;}
-.fl2{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:.1em;color:#fff;margin-bottom:4px;}.fs2{font-size:9px;letter-spacing:.25em;color:var(--pk);margin-bottom:20px;}
-footer ul{display:flex;gap:20px;justify-content:center;list-style:none;margin-bottom:20px;flex-wrap:wrap;}footer ul a{font-size:11px;letter-spacing:.1em;color:rgba(255,255,255,.4);text-decoration:none;transition:color .2s;}footer ul a:hover{color:var(--pk);}
-.fdots{display:flex;gap:7px;justify-content:center;margin-bottom:20px;}.fdot{width:14px;height:14px;border-radius:50%;}.fcp{font-size:10px;letter-spacing:.1em;}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s;}.reveal.visible{opacity:1;transform:none;}
-.d1x{transition-delay:.1s;}.d2x{transition-delay:.2s;}.d3x{transition-delay:.3s;}.d4x{transition-delay:.4s;}
-@media(max-width:1024px){.fg,.lg{grid-template-columns:1fr 1fr;}.fs{grid-template-columns:1fr 1fr;gap:28px;}.fs::before{display:none;}.sg{grid-template-columns:1fr;}}
-@media(max-width:768px){nav{padding:11px 18px;}nav ul{display:none;}.sec{padding:56px 18px;}.fg,.lg{grid-template-columns:1fr;}.fs{grid-template-columns:1fr 1fr;}.hero{padding:96px 18px 56px;}}
+nav ul{display:flex;gap:28px;list-style:none;}nav ul a{font-size:11px;letter-spacing:.15em;text-decoration:none;color:var(--inks);font-weight:500;transition:color .2s;}nav ul a:hover{color:var(--pkd);}
+.ncta{background:var(--pkd);color:#fff;border:none;font-family:'Noto Sans JP',sans-serif;font-size:11px;letter-spacing:.15em;padding:11px 24px;font-weight:700;cursor:pointer;border-radius:4px;transition:background .2s;}.ncta:hover{background:var(--ink);}
 
+/* HERO */
+.hero{min-height:100vh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden;}
+.hero-l{display:flex;flex-direction:column;justify-content:center;padding:140px 56px 80px 72px;position:relative;z-index:2;}
+.hero-eyebrow{font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:20px;display:flex;align-items:center;gap:10px;}
+.hero-eyebrow::before{content:'';display:inline-block;width:28px;height:1px;background:var(--gold);}
+h1{font-family:'Zen Maru Gothic',sans-serif;font-size:clamp(36px,4.5vw,64px);font-weight:900;line-height:1.2;margin-bottom:20px;}
+h1 em{font-style:normal;color:var(--pkd);}
+.hero-sub{font-size:14px;line-height:2.1;color:var(--inks);max-width:420px;margin-bottom:40px;}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;}
+.btn-main{background:var(--pkd);color:#fff;border:none;font-family:'Noto Sans JP',sans-serif;font-size:13px;font-weight:700;letter-spacing:.1em;padding:16px 36px;cursor:pointer;transition:all .3s;border-radius:4px;}.btn-main:hover{background:var(--ink);}
+.btn-sub{background:transparent;color:var(--ink);border:2px solid var(--ink);font-family:'Noto Sans JP',sans-serif;font-size:13px;font-weight:500;letter-spacing:.1em;padding:14px 36px;cursor:pointer;transition:all .3s;border-radius:4px;}.btn-sub:hover{background:var(--ink);color:#fff;}
+.hero-r{position:relative;overflow:hidden;background:linear-gradient(145deg,#FEE8F2,#F0FAF5);}
+.hero-visual{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;}
+.drops-ring{position:relative;width:320px;height:320px;}
+.hd{position:absolute;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 8px 24px rgba(0,0,0,.12);animation:df 4s ease-in-out infinite;}
+.hd::after{content:'';position:absolute;top:8px;left:12px;width:16px;height:9px;background:rgba(255,255,255,.55);border-radius:50%;transform:rotate(-30deg);}
+.hd1{width:80px;height:80px;background:linear-gradient(135deg,#F9BCCE,#F07898);top:0;left:50%;transform:translateX(-50%);animation-delay:0s;}
+.hd2{width:72px;height:72px;background:linear-gradient(135deg,#B8F0D8,#6FC4A4);top:18%;right:0;animation-delay:.5s;}
+.hd3{width:68px;height:68px;background:linear-gradient(135deg,#FBF090,#E8C840);bottom:18%;right:0;animation-delay:1s;}
+.hd4{width:80px;height:80px;background:linear-gradient(135deg,#DCC8F0,#A880C8);bottom:0;left:50%;transform:translateX(-50%);animation-delay:1.5s;}
+.hd5{width:72px;height:72px;background:linear-gradient(135deg,#B8E8FC,#68B8E8);bottom:18%;left:0;animation-delay:2s;}
+.hd6{width:68px;height:68px;background:linear-gradient(135deg,#FBCBA8,#E89870);top:18%;left:0;animation-delay:2.5s;}
+.hd-center{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;}
+.hd-center-label{font-family:'Bebas Neue',sans-serif;font-size:13px;letter-spacing:.2em;color:var(--inks);}
+.hd-center-num{font-family:'Zen Maru Gothic',sans-serif;font-size:40px;font-weight:900;color:var(--pkd);line-height:1;}
+@keyframes df{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+.hd1,.hd4{animation:dfx 4s ease-in-out infinite;}
+@keyframes dfx{0%,100%{transform:translateX(-50%) translateY(0);}50%{transform:translateX(-50%) translateY(-10px);}}
+
+/* TICKER */
+.ticker{background:var(--ink);color:#fff;padding:12px 0;overflow:hidden;white-space:nowrap;}
+.ti{display:inline-flex;animation:tk 22s linear infinite;}
+.titem{display:inline-flex;align-items:center;gap:12px;padding:0 24px;font-size:11px;letter-spacing:.2em;font-weight:500;}.tsep{color:var(--pk);}
+@keyframes tk{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+/* SECTIONS */
+.sec{padding:96px 72px;}.si{max-width:1080px;margin:0 auto;}
+.sec-alt{background:linear-gradient(160deg,#FEF0F6 0%,#F7F3EE 100%);}
+.sec-dark{background:var(--ink);color:#fff;}
+.label{display:inline-flex;align-items:center;gap:8px;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:16px;}
+.label::before{content:'';display:inline-block;width:20px;height:1px;background:var(--gold);}
+h2{font-family:'Zen Maru Gothic',sans-serif;font-size:clamp(24px,3.5vw,44px);font-weight:900;line-height:1.25;margin-bottom:16px;}
+h2 em{font-style:normal;color:var(--pkd);}
+.sec-dark h2 em{color:var(--pk);}
+.lead{font-size:14px;line-height:2.1;color:var(--inks);max-width:600px;margin-bottom:48px;}
+.sec-dark .lead{color:rgba(255,255,255,.65);}
+
+/* WHAT */
+.what-grid{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:flex-start;}
+.what-text{}
+.what-points{display:flex;flex-direction:column;gap:14px;margin-top:32px;}
+.wp{display:flex;align-items:flex-start;gap:14px;background:#fff;border-radius:12px;padding:18px 20px;box-shadow:0 4px 16px rgba(0,0,0,.05);}
+.wp-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;margin-top:5px;}
+.wp-title{font-size:13px;font-weight:700;margin-bottom:3px;}
+.wp-text{font-size:12px;line-height:1.9;color:var(--inks);}
+.what-visual{display:flex;align-items:flex-start;justify-content:center;}
+.wv-bg{position:absolute;inset:0;border-radius:50%;background:linear-gradient(145deg,#FEE8F2,#F0FAF5);}
+.wv-drops{position:absolute;inset:0;}
+.wvd{position:absolute;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;box-shadow:0 6px 18px rgba(0,0,0,.1);}
+.wvd::after{content:'';position:absolute;top:5px;left:9px;width:12px;height:7px;background:rgba(255,255,255,.5);border-radius:50%;transform:rotate(-30deg);}
+.wvd1{width:56px;height:56px;background:linear-gradient(135deg,#F9BCCE,#F07898);top:-20px;left:50%;transform:translateX(-50%);}
+.wvd2{width:50px;height:50px;background:linear-gradient(135deg,#B8F0D8,#6FC4A4);top:12%;right:-16px;}
+.wvd3{width:46px;height:46px;background:linear-gradient(135deg,#FBF090,#E8C840);bottom:12%;right:-16px;}
+.wvd4{width:56px;height:56px;background:linear-gradient(135deg,#DCC8F0,#A880C8);bottom:-20px;left:50%;transform:translateX(-50%);}
+.wvd5{width:50px;height:50px;background:linear-gradient(135deg,#B8E8FC,#68B8E8);bottom:12%;left:-16px;}
+.wvd6{width:46px;height:46px;background:linear-gradient(135deg,#FBCBA8,#E89870);top:12%;left:-16px;}
+.wv-center{font-size:64px;position:relative;z-index:2;}
+
+/* REASONS */
+.reasons-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:48px;}
+.rc{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:32px 28px;transition:all .3s;}
+.rc:hover{background:rgba(255,255,255,.1);border-color:var(--pk);}
+.rc-num{font-family:'Bebas Neue',sans-serif;font-size:48px;color:var(--pk);opacity:.4;line-height:1;margin-bottom:12px;}
+.rc-title{font-family:'Zen Maru Gothic',sans-serif;font-size:17px;font-weight:700;margin-bottom:10px;color:#fff;}
+.rc-text{font-size:13px;line-height:2;color:rgba(255,255,255,.6);}
+
+/* PROCESS FLOW */
+.process-flow{background:#fff;border-radius:20px;padding:24px 20px;box-shadow:0 8px 32px rgba(0,0,0,.08);width:100%;}
+.pf-title{font-family:'Zen Maru Gothic',sans-serif;font-size:13px;font-weight:700;letter-spacing:.15em;color:var(--inks);text-align:center;margin-bottom:20px;text-transform:uppercase;}
+.pf-steps{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr;align-items:start;gap:6px;margin-bottom:20px;}
+.pf-step{text-align:center;}
+.pf-step-icon{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:20px;margin:0 auto 6px;box-shadow:0 4px 12px rgba(0,0,0,.1);}
+.pf-step-label{font-size:11px;font-weight:700;color:var(--ink);margin-bottom:3px;letter-spacing:.05em;}
+.pf-step-desc{font-size:10px;line-height:1.6;color:var(--inks);}
+.pf-arrow{font-size:16px;color:var(--pk);font-weight:700;flex-shrink:0;padding-top:16px;}
+.pf-result{background:linear-gradient(135deg,#FEE8F2,#F0FAF5);border-radius:12px;padding:14px 20px;text-align:center;}
+.pf-result-drop{display:flex;gap:10px;justify-content:center;margin-bottom:8px;}
+.pf-drop-sample{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 6px 16px rgba(0,0,0,.12);position:relative;}
+.pf-drop-sample::after{content:'';position:absolute;top:4px;left:7px;width:9px;height:5px;background:rgba(255,255,255,.6);border-radius:50%;transform:rotate(-30deg);}
+.pf-drop-sample.d1{background:linear-gradient(135deg,#F9BCCE,#F07898);}
+.pf-drop-sample.d2{background:linear-gradient(135deg,#B8F0D8,#6FC4A4);}
+.pf-drop-sample.d3{background:linear-gradient(135deg,#FBF090,#E8C840);}
+.pf-result-text{font-family:'Zen Maru Gothic',sans-serif;font-size:13px;font-weight:700;color:var(--pkd);}
+
+/* SPEC COMPARE */
+.spec-compare{display:flex;align-items:center;gap:16px;}
+.sc-box{flex:1;background:#fff;border-radius:16px;padding:24px 20px;text-align:center;border:2px solid var(--ll);}
+.sc-box-active{border-color:var(--pk);box-shadow:0 8px 28px rgba(244,167,192,.25);}
+.sc-label{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--inks);margin-bottom:16px;}
+.sc-label-active{color:var(--pkd);}
+.sc-visual{position:relative;width:80px;height:80px;margin:0 auto 16px;border-radius:50%;display:flex;align-items:center;justify-content:center;}
+.sc-visual.flat{background:#f0f0f0;}
+.sc-visual.dome{background:linear-gradient(135deg,#FEE8F2,#F0FAF5);box-shadow:0 8px 24px rgba(244,167,192,.3);}
+.sc-seal-flat{font-size:36px;opacity:.5;}
+.sc-seal-dome{font-size:36px;}
+.sc-dome-shine{position:absolute;top:10px;left:16px;width:20px;height:12px;background:rgba(255,255,255,.6);border-radius:50%;transform:rotate(-30deg);}
+.sc-cross{position:absolute;top:-6px;right:-6px;width:22px;height:22px;background:#ccc;border-radius:50%;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:700;}
+.sc-check{position:absolute;top:-6px;right:-6px;width:22px;height:22px;background:var(--pkd);border-radius:50%;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;font-weight:700;}
+.sc-list{list-style:none;text-align:left;display:flex;flex-direction:column;gap:6px;}
+.sc-list li{font-size:11px;color:var(--inks);padding-left:14px;position:relative;line-height:1.6;}
+.sc-list li::before{content:'–';position:absolute;left:0;color:#ccc;}
+.sc-list-active li::before{content:'✓';color:var(--pkd);font-weight:700;}
+.sc-list-active li{color:var(--ink);font-weight:500;}
+.sc-vs{font-family:'Bebas Neue',sans-serif;font-size:28px;color:var(--pk);flex-shrink:0;}
+
+/* SPEC CONTENT override */
+.spec-content{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+
+.what-visual{display:flex;align-items:flex-start;justify-content:center;}
+.what-grid{align-items:flex-start;}
+
+display:flex;gap:8px;margin-bottom:40px;flex-wrap:wrap;}
+.stab{background:#fff;border:2px solid var(--ll);border-radius:999px;padding:8px 20px;font-size:12px;font-weight:700;letter-spacing:.05em;cursor:pointer;transition:all .2s;}
+.stab.active,.stab:hover{background:var(--pkd);border-color:var(--pkd);color:#fff;}
+.spec-content{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+.spec-visual-box{background:linear-gradient(145deg,#FEE8F2,#F0FAF5);border-radius:20px;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;font-size:96px;}
+.spec-list{list-style:none;display:flex;flex-direction:column;gap:16px;}
+.sli{display:flex;align-items:flex-start;gap:14px;padding:16px 20px;background:#fff;border-radius:12px;border-left:4px solid var(--pk);box-shadow:0 2px 12px rgba(0,0,0,.05);}
+.sli-t{font-size:12px;font-weight:700;margin-bottom:4px;color:var(--ink);}
+.sli-d{font-size:12px;line-height:1.9;color:var(--inks);}
+
+/* SCENE */
+.scene-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:48px;}
+.scene-card{border-radius:16px;overflow:hidden;position:relative;min-height:200px;cursor:pointer;transition:transform .3s;border:2px solid transparent;}
+.scene-card:hover{transform:translateY(-4px);}
+.scene-card-bg{position:absolute;inset:0;}
+.scene-card:nth-child(1){background:#fff;border-color:#FBDDE8;}.scene-card:nth-child(1) .scene-card-bg{background:linear-gradient(145deg,#FFF0F5,#fff);}
+.scene-card:nth-child(2){background:#fff;border-color:#C8EAD8;}.scene-card:nth-child(2) .scene-card-bg{background:linear-gradient(145deg,#F0FAF5,#fff);}
+.scene-card:nth-child(3){background:#fff;border-color:#DDD0F0;}.scene-card:nth-child(3) .scene-card-bg{background:linear-gradient(145deg,#F5F0FF,#fff);}
+.scene-card:nth-child(4){background:#fff;border-color:#F0E0A0;}.scene-card:nth-child(4) .scene-card-bg{background:linear-gradient(145deg,#FFFBE8,#fff);}
+.scene-card:nth-child(1):hover{border-color:var(--pkd);}
+.scene-card:nth-child(2):hover{border-color:#4A9A80;}
+.scene-card:nth-child(3):hover{border-color:#8860B8;}
+.scene-card:nth-child(4):hover{border-color:#C8A020;}
+.scene-card-content{position:relative;z-index:2;padding:28px 24px;height:100%;display:flex;flex-direction:column;justify-content:flex-start;}
+.scene-icon{font-size:36px;margin-bottom:12px;}
+.scene-title{font-family:'Zen Maru Gothic',sans-serif;font-size:18px;font-weight:900;color:var(--ink);margin-bottom:8px;}
+.scene-text{font-size:12px;line-height:1.9;color:var(--inks);}
+.scene-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+.scene-card:nth-child(1) .stag{background:#FBDDE8;color:var(--pkd);}
+.scene-card:nth-child(2) .stag{background:#C8EAD8;color:#2A7A58;}
+.scene-card:nth-child(3) .stag{background:#DDD0F0;color:#6040A0;}
+.scene-card:nth-child(4) .stag{background:#F0E0A0;color:#906000;}
+.stag{font-size:10px;padding:3px 10px;border-radius:999px;letter-spacing:.05em;font-weight:500;}
+
+/* QUALITY */
+.quality-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px;}
+.qc{background:#fff;border-radius:16px;padding:28px 24px;border-top:4px solid var(--pk);box-shadow:0 4px 20px rgba(0,0,0,.06);transition:transform .3s;}
+.qc:hover{transform:translateY(-4px);}
+.qc-icon{font-size:36px;margin-bottom:14px;}
+.qc-title{font-family:'Zen Maru Gothic',sans-serif;font-size:15px;font-weight:700;margin-bottom:8px;}
+.qc-text{font-size:12px;line-height:2;color:var(--inks);}
+
+/* FLOW */
+.flow-steps{display:flex;flex-direction:column;gap:0;margin-top:48px;}
+.fstep{display:grid;grid-template-columns:80px 1fr;gap:24px;align-items:flex-start;position:relative;padding-bottom:0;}
+.fstep:not(:last-child)::before{content:'';position:absolute;left:39px;top:80px;bottom:-8px;width:2px;background:repeating-linear-gradient(180deg,var(--pk) 0,var(--pk) 6px,transparent 6px,transparent 12px);}
+.fstep{margin-bottom:32px;}
+.fstep-num{width:80px;height:80px;border-radius:50%;background:var(--pk);display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;}
+.fstep-n{font-family:'Bebas Neue',sans-serif;font-size:24px;color:#fff;line-height:1;}
+.fstep-i{font-size:16px;}
+.fstep-body{padding-top:16px;}
+.fstep-title{font-family:'Zen Maru Gothic',sans-serif;font-size:17px;font-weight:700;margin-bottom:8px;}
+.fstep-text{font-size:13px;line-height:2;color:var(--inks);}
+.fstep-note{display:inline-block;margin-top:8px;font-size:11px;background:var(--lm);color:var(--ink);padding:4px 12px;border-radius:999px;font-weight:700;}
+
+/* PRICE */
+.price-tabs{display:flex;gap:8px;margin-bottom:32px;flex-wrap:wrap;}
+.ptab{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:4px;padding:10px 24px;font-size:12px;font-weight:700;letter-spacing:.05em;color:rgba(255,255,255,.6);cursor:pointer;transition:all .2s;}
+.ptab.active,.ptab:hover{background:var(--pk);border-color:var(--pk);color:#fff;}
+.price-table{width:100%;border-collapse:collapse;margin-bottom:20px;}
+.price-table th{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--gold);padding:14px 16px;text-align:left;border-bottom:1px solid rgba(255,255,255,.1);font-weight:500;}
+.price-table td{font-size:13px;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.06);color:rgba(255,255,255,.8);}
+.price-table tr:hover td{background:rgba(255,255,255,.04);}
+.price-table .highlight{color:var(--pk);font-weight:700;}
+.price-note{font-size:11px;line-height:2;color:rgba(255,255,255,.4);margin-top:16px;}
+.price-note span{color:var(--lm);}
+
+/* FAQ */
+.faq-list{margin-top:48px;display:flex;flex-direction:column;gap:10px;}
+.fi{background:#fff;border-radius:12px;overflow:hidden;border:2px solid transparent;transition:border-color .2s;}.fi.open{border-color:var(--pk);}
+.fq{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;cursor:pointer;gap:12px;}
+.fql{display:flex;align-items:center;gap:12px;}.fqi{width:28px;height:28px;border-radius:50%;background:var(--pk);color:#fff;font-weight:900;font-size:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}.fqt{font-size:13px;font-weight:700;}
+.farr{font-size:16px;color:var(--pkd);transition:transform .3s;flex-shrink:0;}.fi.open .farr{transform:rotate(180deg);}
+.fa{padding:0 24px 0 64px;max-height:0;overflow:hidden;transition:max-height .4s ease,padding .3s;font-size:13px;line-height:2;color:var(--inks);}.fi.open .fa{max-height:200px;padding:0 24px 20px 64px;}
+.faq-cat{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin:32px 0 12px;font-weight:700;}
+
+/* CTA */
+#cta{background:linear-gradient(145deg,var(--pkd),#C04878);text-align:center;padding:96px 40px;position:relative;overflow:hidden;}
+.cta-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 30% 50%,rgba(255,255,255,.08) 0%,transparent 60%),radial-gradient(ellipse at 70% 50%,rgba(255,255,255,.06) 0%,transparent 60%);}
+.cta-title{font-family:'Zen Maru Gothic',sans-serif;font-size:clamp(28px,4vw,52px);font-weight:900;color:#fff;position:relative;z-index:1;margin-bottom:16px;}
+.cta-sub{font-size:14px;color:rgba(255,255,255,.8);margin-bottom:16px;position:relative;z-index:1;line-height:2;}
+.cta-note{font-size:12px;color:rgba(255,255,255,.6);margin-bottom:40px;position:relative;z-index:1;}
+.cta-form{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;margin-bottom:24px;}
+.cta-input{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.4);color:#fff;font-family:'Noto Sans JP',sans-serif;font-size:13px;padding:14px 20px;border-radius:4px;width:260px;outline:none;}
+.cta-input::placeholder{color:rgba(255,255,255,.6);}
+.cta-btn{background:#fff;color:var(--pkd);border:none;font-family:'Noto Sans JP',sans-serif;font-size:13px;font-weight:700;letter-spacing:.1em;padding:14px 36px;border-radius:4px;cursor:pointer;transition:all .3s;white-space:nowrap;}.cta-btn:hover{background:var(--lm);}
+.cta-items{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;position:relative;z-index:1;}
+.cta-item{display:flex;align-items:center;gap:8px;font-size:12px;color:rgba(255,255,255,.8);}
+.cta-check{width:18px;height:18px;border-radius:50%;background:rgba(255,255,255,.25);display:flex;align-items:center;justify-content:center;font-size:10px;}
+
+footer{background:#1A1210;color:rgba(255,255,255,.5);padding:48px 72px 32px;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:48px;}
+.fl2{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:.1em;color:#fff;margin-bottom:4px;}.fs2{font-size:8px;letter-spacing:.25em;color:var(--pk);margin-bottom:16px;}.ftag{font-size:11px;line-height:1.9;color:rgba(255,255,255,.35);max-width:220px;}
+.fc-t{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:14px;}
+footer ul{list-style:none;}footer ul li{margin-bottom:10px;}footer ul a{font-size:12px;color:rgba(255,255,255,.4);text-decoration:none;transition:color .2s;}footer ul a:hover{color:var(--pk);}
+.footer-bottom{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.08);padding-top:24px;display:flex;justify-content:space-between;align-items:center;}
+.fcp{font-size:10px;letter-spacing:.1em;color:rgba(255,255,255,.25);}
+.fdots{display:flex;gap:6px;}.fdot{width:12px;height:12px;border-radius:50%;}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s;}.reveal.visible{opacity:1;transform:none;}
+.d1{transition-delay:.1s;}.d2{transition-delay:.2s;}.d3{transition-delay:.3s;}.d4{transition-delay:.4s;}
+
+@media(max-width:1024px){
+  .hero{grid-template-columns:1fr;}.hero-r{min-height:50vw;}
+  .what-grid,.spec-content{grid-template-columns:1fr;}
+  .reasons-grid,.scene-grid,.quality-grid{grid-template-columns:1fr 1fr;}
+  footer{grid-template-columns:1fr 1fr;}
+  .sec{padding:72px 40px;}
+}
+@media(max-width:768px){
+  nav{padding:12px 20px;}nav ul{display:none;}
+  .sec{padding:56px 20px;}
+  .reasons-grid,.scene-grid,.quality-grid{grid-template-columns:1fr;}
+  .hero-l{padding:100px 24px 48px;}
+  footer{grid-template-columns:1fr;padding:40px 24px 24px;}
+}
 </style>
+</head>
+<body>
 
 <nav>
-  <div class="nb"><span class="nb-m">PALETTE DROP SEALS</span><span class="nb-s">パレットプロダクツカンパニー</span></div>
-  <ul><li><a href="#features">特長</a></li><li><a href="#spec">仕様</a></li><li><a href="#lineup">ラインナップ</a></li><li><a href="#faq">FAQ</a></li></ul>
-  <button class="ncta" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">お問い合わせ</button>
+  <div class="nb"><span class="nb-m">BONBON DROP SEAL</span><span class="nb-s">パレットプロダクツカンパニー — OEM製造サービス</span></div>
+  <ul>
+    <li><a href="#what">製品について</a></li>
+    <li><a href="#reasons">選ばれる理由</a></li>
+    <li><a href="#flow">製作の流れ</a></li>
+    <li><a href="#price">料金</a></li>
+    <li><a href="#faq">FAQ</a></li>
+  </ul>
+  <button class="ncta" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">無料で相談する</button>
 </nav>
 
+<!-- HERO -->
 <section class="hero">
-  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div><div class="blob b4"></div>
-  <div class="hc">
-    <div class="badge"><div class="bdot"></div>NEW — パレットオリジナルキャラクター登場</div>
-    <h1>ぷっくり、つやつや。<br><span class="ha">かわいいが、弾ける。</span></h1>
-    <p class="hsub">パレット ドロップシール — Palette Drop Seals</p>
-    <p class="hdesc">キャンディのようなぷっくり立体感と、オリジナルキャラクターの世界観が詰まったコレクタブルシール。<br>手帳、スマホ、文具——あなたの日常に彩りを。</p>
-    <div class="drops"><div class="drop d1">🐰</div><div class="drop d2">🌿</div><div class="drop d3">⭐</div><div class="drop d4">🦋</div><div class="drop d5">💎</div><div class="drop d6">🍑</div></div>
-    <div class="hbtns">
-      <button class="bm" onclick="document.getElementById('lineup').scrollIntoView({behavior:'smooth'})">ラインナップを見る</button>
-      <button class="bs" onclick="document.getElementById('features').scrollIntoView({behavior:'smooth'})">詳しく知る</button>
+  <div class="hero-l">
+    <div class="hero-eyebrow">OEM製造 / オリジナル製作</div>
+    <h1>ぷっくり立体シールを<br><em>あなたのブランドで。</em></h1>
+    <p class="hero-sub">ボンボンドロップシールは、透明樹脂によるキャンディのようなツヤ感と立体感が特徴のオリジナルシール。ノベルティ・物販・推し活グッズまで、あなたのオリジナルデザインで製作します。</p>
+    <div class="hero-btns">
+      <button class="btn-main" onclick="document.getElementById('cta').scrollIntoView({behavior:'smooth'})">無料で相談・見積もりを依頼</button>
+      <button class="btn-sub" onclick="document.getElementById('price').scrollIntoView({behavior:'smooth'})">料金を見る</button>
+    </div>
+  </div>
+  <div class="hero-r">
+    <div class="hero-visual">
+      <div class="drops-ring">
+        <div class="hd hd1">🐰</div><div class="hd hd2">🌿</div><div class="hd hd3">⭐</div>
+        <div class="hd hd4">🦋</div><div class="hd hd5">💎</div><div class="hd hd6">🍑</div>
+        <div class="hd-center"><div class="hd-center-label">累計出荷</div><div class="hd-center-num">1,500<span style="font-size:20px;">万枚</span></div></div>
+      </div>
     </div>
   </div>
 </section>
 
+<!-- TICKER -->
 <div class="ticker"><div class="ti">
-  <span class="titem">ぷっくり立体シール<span class="tsep">✦</span></span><span class="titem">オリジナルキャラクター<span class="tsep">✦</span></span><span class="titem">コレクタブル<span class="tsep">✦</span></span><span class="titem">手帳デコ<span class="tsep">✦</span></span><span class="titem">スマホデコ<span class="tsep">✦</span></span><span class="titem">シール交換<span class="tsep">✦</span></span><span class="titem">限定コレクション<span class="tsep">✦</span></span><span class="titem">推し活グッズ<span class="tsep">✦</span></span><span class="titem">ぷっくり立体シール<span class="tsep">✦</span></span><span class="titem">オリジナルキャラクター<span class="tsep">✦</span></span><span class="titem">コレクタブル<span class="tsep">✦</span></span><span class="titem">手帳デコ<span class="tsep">✦</span></span><span class="titem">スマホデコ<span class="tsep">✦</span></span><span class="titem">シール交換<span class="tsep">✦</span></span><span class="titem">限定コレクション<span class="tsep">✦</span></span><span class="titem">推し活グッズ<span class="tsep">✦</span></span>
+  <span class="titem">ぷっくり立体シール<span class="tsep"> ✦ </span></span><span class="titem">OEM製造対応<span class="tsep"> ✦ </span></span><span class="titem">オリジナルデザイン<span class="tsep"> ✦ </span></span><span class="titem">ノベルティ<span class="tsep"> ✦ </span></span><span class="titem">物販グッズ<span class="tsep"> ✦ </span></span><span class="titem">推し活グッズ<span class="tsep"> ✦ </span></span><span class="titem">全数検品<span class="tsep"> ✦ </span></span><span class="titem">工場直取引<span class="tsep"> ✦ </span></span>
+  <span class="titem">ぷっくり立体シール<span class="tsep"> ✦ </span></span><span class="titem">OEM製造対応<span class="tsep"> ✦ </span></span><span class="titem">オリジナルデザイン<span class="tsep"> ✦ </span></span><span class="titem">ノベルティ<span class="tsep"> ✦ </span></span><span class="titem">物販グッズ<span class="tsep"> ✦ </span></span><span class="titem">推し活グッズ<span class="tsep"> ✦ </span></span><span class="titem">全数検品<span class="tsep"> ✦ </span></span><span class="titem">工場直取引<span class="tsep"> ✦ </span></span>
 </div></div>
 
-<section class="sec" id="features"><div class="si">
-  <div class="lp reveal">✨ Features</div>
-  <h2 class="reveal d1x">パレットドロップシールの3つの魅力</h2>
-  <p class="sb reveal d2x">ただのシールじゃない。透明感あふれる立体感、パレット独自のキャラクター世界観、そして集める楽しさ——3つの魅力が詰まっています。</p>
-  <div class="fg">
-    <div class="fc reveal d1x"><span class="fi">💎</span><div class="ft">ぷっくり立体・つやつや質感</div><p class="fd">透明樹脂が生み出す立体感とキャンディのようなツヤ感。平面シールとは一線を画す、触りたくなる質感が魅力です。写真映えも抜群。</p></div>
-    <div class="fc reveal d2x"><span class="fi">🎨</span><div class="ft">パレット オリジナルキャラクター</div><p class="fd">パレットプロダクツカンパニーが生み出したオリジナルキャラクターたちが登場。ひとつひとつに個性と物語が宿る、唯一無二のデザインです。</p></div>
-    <div class="fc reveal d3x"><span class="fi">🗂️</span><div class="ft">集める・交換する・飾る</div><p class="fd">シリーズ・レアリティ設計で集めるほど楽しくなる仕組み。シール帳でコレクション、友達と交換、お気に入りを飾って楽しめます。</p></div>
-    <div class="fc reveal d1x"><span class="fi">🌈</span><div class="ft">バラエティ豊富なカラー展開</div><p class="fd">ピンク・ミント・レモン・ラベンダー・スカイなど、パレットならではの豊かなカラーバリエーション。どれもかわいくて選べない！</p></div>
-    <div class="fc reveal d2x"><span class="fi">📔</span><div class="ft">幅広い用途・デコレーション</div><p class="fd">手帳・スマホ・文具・お手紙・ネイルなど、使い方は自由自在。剥がして貼るだけで日常がぐっとかわいくなります。</p></div>
-    <div class="fc reveal d3x"><span class="fi">🎁</span><div class="ft">プレゼント・推し活にも</div><p class="fd">大切な人へのプチギフトに、推し活グッズとして、自分へのご褒美に。幅広いシーンで喜ばれる新感覚のコレクタブルアイテムです。</p></div>
+<!-- WHAT -->
+<section class="sec" id="what"><div class="si">
+  <div class="what-grid">
+    <div class="what-text">
+      <div class="label reveal">What is Bonbon Drop Seal</div>
+      <h2 class="reveal d1">ボンボンドロップシールとは<br><em>ぷっくり立体シール</em>の<br>オリジナル製作サービスです</h2>
+      <p class="lead reveal d2">印刷 → 厚盛り樹脂加工 → 硬化 → 精密カットの4工程で製造される立体シール。通常のシールにはない"触りたくなる"質感と透明感で、ノベルティ・物販グッズとしての価値を高めます。</p>
+      <div class="what-points reveal d3">
+        <div class="wp"><div class="wp-dot" style="background:var(--pkd);margin-top:5px;"></div><div><div class="wp-title">透明樹脂ドーム加工</div><div class="wp-text">キャンディのようなツヤ感と立体感。「ぷっくりシール」「キャンディシール」とも呼ばれます。</div></div></div>
+        <div class="wp"><div class="wp-dot" style="background:var(--mt);margin-top:5px;"></div><div><div class="wp-title">ダイカット対応</div><div class="wp-text">星・ハート・キャラクター輪郭など、ブランドの世界観に合わせた自由な形状に対応。</div></div></div>
+        <div class="wp"><div class="wp-dot" style="background:var(--lm);margin-top:5px;"></div><div><div class="wp-title">シート名入れ・ロゴ印刷</div><div class="wp-text">台紙に社名・ブランドロゴを印刷。SNS投稿への写り込みでブランドの二次接触を生みます。</div></div></div>
+      </div>
+    </div>
+    <div class="what-visual reveal d1">
+      <div class="process-flow">
+        <div class="pf-title">製造4工程</div>
+        <div class="pf-steps">
+          <div class="pf-step">
+            <div class="pf-step-icon" style="background:linear-gradient(135deg,#F9BCCE,#F07898);">🖨️</div>
+            <div class="pf-step-label">① 印刷</div>
+            <div class="pf-step-desc">オリジナルデザインをシートに高精細印刷</div>
+          </div>
+          <div class="pf-arrow">→</div>
+          <div class="pf-step">
+            <div class="pf-step-icon" style="background:linear-gradient(135deg,#B8F0D8,#6FC4A4);">💧</div>
+            <div class="pf-step-label">② 樹脂盛り</div>
+            <div class="pf-step-desc">透明樹脂をドーム状に厚盛り加工</div>
+          </div>
+          <div class="pf-arrow">→</div>
+          <div class="pf-step">
+            <div class="pf-step-icon" style="background:linear-gradient(135deg,#FBF090,#E8C840);">⚡</div>
+            <div class="pf-step-label">③ 硬化</div>
+            <div class="pf-step-desc">UV照射で樹脂を均一に硬化させる</div>
+          </div>
+          <div class="pf-arrow">→</div>
+          <div class="pf-step">
+            <div class="pf-step-icon" style="background:linear-gradient(135deg,#DCC8F0,#A880C8);">✂️</div>
+            <div class="pf-step-label">④ 精密カット</div>
+            <div class="pf-step-desc">型に沿って0.1mm精度でダイカット</div>
+          </div>
+        </div>
+        <div class="pf-result">
+          <div class="pf-result-drop">
+            <div class="pf-drop-sample d1">🐰</div>
+            <div class="pf-drop-sample d2">🌿</div>
+            <div class="pf-drop-sample d3">⭐</div>
+          </div>
+          <div class="pf-result-text">ぷっくり立体シール　完成！</div>
+        </div>
+      </div>
+    </div>
   </div>
 </div></section>
 
-<section class="sec" id="spec"><div class="si">
-  <div class="lp reveal">🔍 Product Spec</div>
-  <h2 class="reveal d1x">商品仕様</h2>
-  <div class="sg">
-    <div class="sv reveal"><div class="scb"><div class="sdr"><div class="rd rd1">🐰</div><div class="rd rd2">🌿</div><div class="rd rd3">⭐</div><div class="rd rd4">🦋</div><div class="rd rd5">💎</div><div class="rd rd6">🍑</div></div><div class="sce">✨</div></div></div>
-    <ul class="sl reveal d1x">
-      <li class="si2"><div class="sd" style="background:var(--pkd);"></div><div><div class="sit">形状・サイズ</div><div class="six">ドロップ型（円形・涙型など）/ 1〜4cm / シール間隔3.5mm以上</div></div></li>
-      <li class="si2"><div class="sd" style="background:var(--mtd);"></div><div><div class="sit">素材・加工</div><div class="six">透明樹脂による立体加工（ぷっくり・つやつや仕上げ）/ 硬質・軟質タイプあり</div></div></li>
-      <li class="si2"><div class="sd" style="background:#E8CC40;"></div><div><div class="sit">デザイン</div><div class="six">パレットプロダクツオリジナルキャラクター / 季節・テーマ別限定デザインも展開予定</div></div></li>
-      <li class="si2"><div class="sd" style="background:var(--lv);"></div><div><div class="sit">コレクション仕様</div><div class="six">レアリティ設計あり / ランダムパック・シート販売の両展開予定</div></div></li>
-      <li class="si2"><div class="sd" style="background:var(--sk);"></div><div><div class="sit">用途</div><div class="six">手帳・スマホ・文具・お手紙・シール帳・ネイル・ラッピングなど</div></div></li>
-      <li class="si2"><div class="sd" style="background:var(--pc);"></div><div><div class="sit">展開予定</div><div class="six">ランダムパック / シートセット / 限定BOX / ガチャ形式（検討中）</div></div></li>
+<!-- REASONS -->
+<section class="sec sec-dark" id="reasons"><div class="si">
+  <div class="label reveal">Why Choose Us</div>
+  <h2 class="reveal d1">パレットが<em>選ばれる</em>4つの理由</h2>
+  <p class="lead reveal d2">品質・コスト・サポート。すべてにこだわったオリジナルシール製作をお届けします。</p>
+  <div class="reasons-grid reveal d2">
+    <div class="rc"><div class="rc-num">01</div><div class="rc-title">工場直取引によるコストパフォーマンス</div><div class="rc-text">中間業者を介さない工場との直接提携により、業界トップクラスのコストパフォーマンスを実現。大ロットほど単価が下がるため、物販グッズとしての利益率も確保できます。</div></div>
+    <div class="rc"><div class="rc-num">02</div><div class="rc-title">独自開発の入稿テンプレートで初めてでも安心</div><div class="rc-text">入稿データの作成ミスによる納期遅延は業界全体の課題。独自開発の入稿テンプレートで、初めてドロップシールを製作する企業でもスムーズに進められます。</div></div>
+    <div class="rc"><div class="rc-num">03</div><div class="rc-title">全数検品で配布後のクレームリスクを最小化</div><div class="rc-text">印刷ズレ・色ムラ・気泡・樹脂ムラ・フチ欠けなど、配布後のトラブルにつながるポイントを1枚ずつ全数検品。基準を満たした商品のみを出荷します。</div></div>
+    <div class="rc"><div class="rc-num">04</div><div class="rc-title">仕様未確定でも相談できる専門サポート</div><div class="rc-text">「シールの仕様が未確定」「柄数をどうするか迷う」という段階でもOK。用途とターゲットをヒアリングし、シート構成まで一緒に整理します。</div></div>
+  </div>
+</div></section>
+
+<!-- SPEC -->
+<section class="sec sec-alt" id="spec"><div class="si">
+  <div class="label reveal">Specifications</div>
+  <h2 class="reveal d1">仕様・<em>加工オプション</em></h2>
+  <p class="lead reveal d2">ブランドの世界観に合わせた自由な仕様設計が可能です。</p>
+  <div class="spec-content reveal d2">
+    <div class="spec-compare reveal d2">
+      <div class="sc-box">
+        <div class="sc-label">通常の平面シール</div>
+        <div class="sc-visual flat">
+          <div class="sc-seal-flat">🐰</div>
+          <div class="sc-cross">✕</div>
+        </div>
+        <ul class="sc-list">
+          <li>ペタっと平面</li>
+          <li>ツヤなし</li>
+          <li>写真映えしにくい</li>
+        </ul>
+      </div>
+      <div class="sc-vs">VS</div>
+      <div class="sc-box sc-box-active">
+        <div class="sc-label sc-label-active">ボンボンドロップシール</div>
+        <div class="sc-visual dome">
+          <div class="sc-seal-dome">🐰</div>
+          <div class="sc-dome-shine"></div>
+          <div class="sc-check">✓</div>
+        </div>
+        <ul class="sc-list sc-list-active">
+          <li>ぷっくり立体感</li>
+          <li>キャンディのようなツヤ</li>
+          <li>SNS映え・触りたくなる</li>
+        </ul>
+      </div>
+    </div>
+    <ul class="spec-list">
+      <li class="sli"><div><div class="sli-t">樹脂ドーム加工（ぷっくり立体感）</div><div class="sli-d">透明樹脂で表面を盛り上げ、キャンディのようなツヤと立体感を実現。硬質タイプ（樹脂入り・重厚なツヤ）と軟質タイプ（軽量・コスト重視）から選択可能。</div></div></li>
+      <li class="sli"><div><div class="sli-t">形状・サイズ</div><div class="sli-d">最小1cm〜最大4cm。シール間隔3.5mm以上。ダイカット対応で星・ハート・キャラクター輪郭など自由な形状に対応（別途35,000円）。</div></div></li>
+      <li class="sli"><div><div class="sli-t">シート・台紙</div><div class="sli-d">一般サイズ（215×90mm）/ ハーフサイズ（107×90mm）。台紙のオリジナルデザイン（表4C/裏1C）込み。ロゴ・ブランド名の名入れ対応。</div></div></li>
+      <li class="sli"><div><div class="sli-t">オプション加工</div><div class="sli-d">ラメ加工（+@12円）/ 台紙ダイカット（35,000円）/ オーロラ台紙（初期3.7万円）/ 台紙厚みアップ（+@10円）</div></div></li>
+      <li class="sli"><div><div class="sli-t">入稿形式</div><div class="sli-d">Adobe Illustrator形式。独自開発の入稿テンプレートを提供。素材支給によるデータ作成サポートも可能（別途40,000円）。</div></div></li>
     </ul>
   </div>
 </div></section>
 
+<!-- SCENE -->
+<section class="sec" id="scene"><div class="si">
+  <div class="label reveal">Use Cases</div>
+  <h2 class="reveal d1">幅広い<em>活用シーン</em></h2>
+  <p class="lead reveal d2">ノベルティから物販・推し活グッズまで、様々なシーンで採用されています。</p>
+  <div class="scene-grid">
+    <div class="scene-card reveal d1"><div class="scene-card-bg"></div><div class="scene-card-content"><div class="scene-icon">🏢</div><div class="scene-title">企業ノベルティ・販促グッズ</div><div class="scene-text">展示会の来場特典、キャンペーン景品、店頭配布のバラマキ施策に。「もらって嬉しい」ノベルティとして捨てられにくく手元に残る確率が高い。</div><div class="scene-tags"><span class="stag">展示会</span><span class="stag">キャンペーン</span><span class="stag">店頭配布</span></div></div></div>
+    <div class="scene-card reveal d2"><div class="scene-card-bg"></div><div class="scene-card-content"><div class="scene-icon">🛍️</div><div class="scene-title">物販・オリジナルグッズ</div><div class="scene-text">ファンシー雑貨店・ミュージアムショップ・ECサイトでの物販に。大ロット製作で原価を抑え、販売利益を確保。キャラクターグッズ・IPコラボ需要も拡大中。</div><div class="scene-tags"><span class="stag">物販</span><span class="stag">ショップ</span><span class="stag">EC</span></div></div></div>
+    <div class="scene-card reveal d3"><div class="scene-card-bg"></div><div class="scene-card-content"><div class="scene-icon">⭐</div><div class="scene-title">推し活・ファングッズ</div><div class="scene-text">シール帳・スマホデコ・手帳カスタマイズなど日常に溶け込む形で長期間ブランド接触。シール交換文化の広がりでコミュニケーションツールとしても注目。</div><div class="scene-tags"><span class="stag">推し活</span><span class="stag">公式グッズ</span><span class="stag">IPコラボ</span></div></div></div>
+    <div class="scene-card reveal d4"><div class="scene-card-bg"></div><div class="scene-card-content"><div class="scene-icon">🏆</div><div class="scene-title">周年記念品・社内インセンティブ</div><div class="scene-text">企業ロゴ・周年ロゴのドロップシールで、通常のステッカーとは一線を画す高級感の記念品に。PCやスマホに貼られることで社員エンゲージメント向上にも。</div><div class="scene-tags"><span class="stag">周年記念</span><span class="stag">社内ギフト</span><span class="stag">取引先ノベルティ</span></div></div></div>
+  </div>
+</div></section>
+
+<!-- QUALITY -->
+<section class="sec sec-alt" id="quality"><div class="si">
+  <div class="label reveal">Quality Control</div>
+  <h2 class="reveal d1"><em>全数検品</em>の品質管理体制</h2>
+  <p class="lead reveal d2">配布後・販売後の印象がブランドイメージに直結します。基準を満たしたものだけを出荷するため、クレームリスクを限りなくゼロに近づけます。</p>
+  <div class="quality-grid">
+    <div class="qc reveal d1"><div class="qc-icon">🔍</div><div class="qc-title">印刷ズレ・色ムラ</div><div class="qc-text">デザインの位置・色味が仕様通りか1枚ずつ確認。印刷ブレによる見栄え不良を排除します。</div></div>
+    <div class="qc reveal d2"><div class="qc-icon">💧</div><div class="qc-title">気泡・樹脂ムラ</div><div class="qc-text">透明感にバラつきがないか確認。気泡や樹脂の偏りは見栄えに直結するため厳格にチェック。</div></div>
+    <div class="qc reveal d3"><div class="qc-icon">🚫</div><div class="qc-title">異物混入</div><div class="qc-text">樹脂内へのゴミ・繊維の混入を確認。配布後に発見されると大きなクレームになるため重点検査。</div></div>
+    <div class="qc reveal d1"><div class="qc-icon">✂️</div><div class="qc-title">フチ欠け・剥がれ</div><div class="qc-text">ダイカット部分の仕上がりが正常かを確認。フチの欠けや剥がれは製品価値を大きく損ないます。</div></div>
+    <div class="qc reveal d2"><div class="qc-icon">✨</div><div class="qc-title">見栄え・ツヤ不良</div><div class="qc-text">ツヤの弱さ・光彩のムラなど、写真映えに影響するポイントを目視で確認します。</div></div>
+    <div class="qc reveal d3"><div class="qc-icon">📦</div><div class="qc-title">梱包・納品形態</div><div class="qc-text">セット組・OPP袋入れなど、ご要望の納品形態に合わせた梱包状態で最終確認を行います。</div></div>
+  </div>
+</div></section>
+
+<!-- FLOW -->
 <section class="sec" id="flow"><div class="si">
-  <div class="lp reveal">📦 How to Enjoy</div>
-  <h2 class="reveal d1x">たのしみ方</h2>
-  <p class="sb reveal d2x">パレットドロップシールのたのしみ方は無限大。まずはゲットして、あなただけの使い方を見つけてください。</p>
-  <div class="fs">
-    <div class="fst reveal d1x"><div class="fnw"><div class="fn">01</div><div class="fic">🛍️</div></div><div class="ftt">ゲットする</div><p class="ftx">店舗・オンラインでパックを購入。どのキャラが入ってるかはお楽しみ！</p></div>
-    <div class="fst reveal d2x"><div class="fnw"><div class="fn">02</div><div class="fic">✨</div></div><div class="ftt">開封する</div><p class="ftx">パックを開けてドキドキの開封体験。レアキャラが出たら大当たり！</p></div>
-    <div class="fst reveal d3x"><div class="fnw"><div class="fn">03</div><div class="fic">🎨</div></div><div class="ftt">デコレーションする</div><p class="ftx">手帳・スマホ・文具に貼って自分だけのスタイルをつくろう。</p></div>
-    <div class="fst reveal d4x"><div class="fnw"><div class="fn">04</div><div class="fic">🔄</div></div><div class="ftt">集める・交換する</div><p class="ftx">コンプリートを目指してコレクション。友達と交換するのも楽しい！</p></div>
+  <div class="label reveal">Process</div>
+  <h2 class="reveal d1">製作の<em>流れ</em></h2>
+  <p class="lead reveal d2">仕様が未確定の段階でもご相談いただけます。用途とターゲットをヒアリングした上で、シート構成まで一緒に整理します。</p>
+  <div class="flow-steps reveal d2">
+    <div class="fstep"><div class="fstep-num"><div class="fstep-n">01</div><div class="fstep-i">💬</div></div><div class="fstep-body"><div class="fstep-title">仕様相談・ヒアリング</div><div class="fstep-text">用途（配布/販売）・数量・納期感を共有いただきます。専門スタッフが最適な仕様をご提案します。シールの仕様や柄数が未確定でもOKです。</div></div></div>
+    <div class="fstep"><div class="fstep-num"><div class="fstep-n">02</div><div class="fstep-i">🎨</div></div><div class="fstep-body"><div class="fstep-title">入稿 / デザインサポート</div><div class="fstep-text">独自開発の入稿テンプレートをお渡しします。柄数・シート構成のご相談も可能です。素材をお持ちでない場合はデータ作成サポートもご利用いただけます（別途40,000円）。</div></div></div>
+    <div class="fstep"><div class="fstep-num"><div class="fstep-n">03</div><div class="fstep-i">👁️</div></div><div class="fstep-body"><div class="fstep-title">サンプル確認</div><div class="fstep-text">量産前に透明感・立体感・色味をサンプルで確認いただきます（校正1回込み）。必要に応じて微調整を行います。<span class="fstep-note">サンプル：約25日</span></div></div></div>
+    <div class="fstep"><div class="fstep-num"><div class="fstep-n">04</div><div class="fstep-i">🏭</div></div><div class="fstep-body"><div class="fstep-title">量産 → 全数検品 → 納品</div><div class="fstep-text">工場で量産後、全数検品を実施。基準を満たした商品のみを出荷します。納品形態（セット組・OPP袋入れ等）もご相談いただけます。<span class="fstep-note">量産：45〜60日程度</span></div></div></div>
   </div>
 </div></section>
 
-<section class="sec" id="lineup"><div class="si">
-  <div class="lp reveal">🎀 Lineup</div>
-  <h2 class="reveal d1x">ラインナップ予定</h2>
-  <p class="sb reveal d2x">季節やテーマに合わせた多彩なコレクションを順次展開予定。どのシリーズもパレットオリジナルキャラクターが勢ぞろい！</p>
-  <div class="lg">
-    <div class="lc reveal d1x"><div class="lct" style="background:linear-gradient(135deg,#FEE4F0,#F9BCD8);"><div class="lcd"><div class="ld" style="background:linear-gradient(135deg,#F9BCCE,#F07898);">🐰</div><div class="ld" style="background:linear-gradient(135deg,#DCC8F0,#A880C8);">🦋</div><div class="ld" style="background:linear-gradient(135deg,#B8E8FC,#68B8E8);">⭐</div><div class="ld" style="background:linear-gradient(135deg,#FBCBA8,#E89870);">🌸</div></div></div><div class="lcb"><div class="lcs">Series 01 — 2025 Spring</div><div class="lcn">はじまりのパレット</div><p class="lcdesc">パレットプロダクツ初のドロップシールコレクション。メインキャラクター4体が初登場。コンプリートを目指そう！</p><span class="ltag">COMING SOON</span></div></div>
-    <div class="lc reveal d2x"><div class="lct" style="background:linear-gradient(135deg,#E0F8EE,#B8ECD8);"><div class="lcd"><div class="ld" style="background:linear-gradient(135deg,#B8F0D8,#6FC4A4);">🌿</div><div class="ld" style="background:linear-gradient(135deg,#FBF090,#E8C840);">🌻</div><div class="ld" style="background:linear-gradient(135deg,#B8E8FC,#68B8E8);">🐸</div><div class="ld" style="background:linear-gradient(135deg,#F9BCCE,#F07898);">🍉</div></div></div><div class="lcb"><div class="lcs">Series 02 — 2025 Summer</div><div class="lcn">なつのいろ</div><p class="lcdesc">夏をテーマにした爽やかカラーのサマーコレクション。ひまわり・スイカ・カエルなど夏モチーフのキャラが勢ぞろい。</p><span class="ltag">COMING SOON</span></div></div>
-    <div class="lc reveal d3x"><div class="lct" style="background:linear-gradient(135deg,#EEE8F8,#D8C8EE);"><div class="lcd"><div class="ld" style="background:linear-gradient(135deg,#DCC8F0,#A880C8);">🌙</div><div class="ld" style="background:linear-gradient(135deg,#FBF090,#E8C840);">⭐</div><div class="ld" style="background:linear-gradient(135deg,#B8E8FC,#68B8E8);">💫</div><div class="ld" style="background:linear-gradient(135deg,#F9BCCE,#F07898);">🔮</div></div></div><div class="lcb"><div class="lcs">Series 03 — 2025 Winter</div><div class="lcn">ほしぞらパレット</div><p class="lcdesc">夜空と星をテーマにした幻想的なウィンターコレクション。月・星・宇宙モチーフのキャラクターたちが登場予定。</p><span class="ltag">PLANNING</span></div></div>
+<!-- PRICE -->
+<section class="sec sec-dark" id="price"><div class="si">
+  <div class="label reveal">Pricing</div>
+  <h2 class="reveal d1"><em>料金表</em>（参考価格）</h2>
+  <p class="lead reveal d2">以下は参考価格です。正式なお見積もりはお問い合わせください。数量・仕様によって変動します。</p>
+  <div class="price-tabs reveal d2">
+    <div class="ptab active" onclick="switchPrice('hard-std',this)">硬質 × 一般サイズ</div>
+    <div class="ptab" onclick="switchPrice('hard-half',this)">硬質 × ハーフサイズ</div>
+    <div class="ptab" onclick="switchPrice('soft-std',this)">軟質 × 一般サイズ</div>
+    <div class="ptab" onclick="switchPrice('soft-half',this)">軟質 × ハーフサイズ</div>
+  </div>
+  <div id="hard-std" class="price-panel reveal d3">
+    <table class="price-table">
+      <thead><tr><th>数量</th><th>シート単価（税別）</th><th>概算合計（税別）</th></tr></thead>
+      <tbody>
+        <tr><td>3,000個</td><td class="highlight">@508円</td><td>約152万円〜</td></tr>
+        <tr><td>5,000個</td><td class="highlight">@402円</td><td>約201万円〜</td></tr>
+        <tr><td>10,000個</td><td class="highlight">@312円</td><td>約312万円〜</td></tr>
+        <tr><td>30,000個</td><td class="highlight">@268円</td><td>約804万円〜</td></tr>
+        <tr><td>50,000個</td><td class="highlight">@224円</td><td>約1,120万円〜</td></tr>
+      </tbody>
+    </table>
+    <p class="price-note">※版代込 / ※量産前サンプル代込（1回）/ ※量産前立体確認込<br>※<span>初回制作費用 別途180,000円 / リピート時 別途88,000円</span>（仮価格・要確認）<br>※ラメ加工+@12円 / 台紙ダイカット35,000円 / 台紙厚みアップ+@10円<br>※上記はすべて参考価格です。正式なお見積もりはお問い合わせください。</p>
+  </div>
+  <div id="hard-half" class="price-panel reveal d3" style="display:none">
+    <table class="price-table">
+      <thead><tr><th>数量</th><th>シート単価（税別）</th><th>概算合計（税別）</th></tr></thead>
+      <tbody>
+        <tr><td>6,000個</td><td class="highlight">@284円</td><td>約170万円〜</td></tr>
+        <tr><td>10,000個</td><td class="highlight">@232円</td><td>約232万円〜</td></tr>
+        <tr><td>30,000個</td><td class="highlight">@203円</td><td>約609万円〜</td></tr>
+        <tr><td>50,000個</td><td class="highlight">@174円</td><td>約870万円〜</td></tr>
+        <tr><td>100,000個</td><td class="highlight">@140円</td><td>約1,400万円〜</td></tr>
+      </tbody>
+    </table>
+    <p class="price-note">※版代込 / ※量産前サンプル代込（1回）<br>※<span>初回制作費用 別途180,000円 / リピート時 別途88,000円</span>（仮価格・要確認）<br>※上記はすべて参考価格です。正式なお見積もりはお問い合わせください。</p>
+  </div>
+  <div id="soft-std" class="price-panel reveal d3" style="display:none">
+    <table class="price-table">
+      <thead><tr><th>数量</th><th>シート単価（税別）</th><th>概算合計（税別）</th></tr></thead>
+      <tbody>
+        <tr><td>3,000個</td><td class="highlight">@402円</td><td>約121万円〜</td></tr>
+        <tr><td>5,000個</td><td class="highlight">@319円</td><td>約160万円〜</td></tr>
+        <tr><td>10,000個</td><td class="highlight">@232円</td><td>約232万円〜</td></tr>
+        <tr><td>30,000個</td><td class="highlight">@198円</td><td>約594万円〜</td></tr>
+        <tr><td>50,000個</td><td class="highlight">@164円</td><td>約820万円〜</td></tr>
+      </tbody>
+    </table>
+    <p class="price-note">※版代込 / ※量産前サンプル代込（1回）<br>※<span>初回制作費用 別途180,000円 / リピート時 別途88,000円</span>（仮価格・要確認）<br>※上記はすべて参考価格です。正式なお見積もりはお問い合わせください。</p>
+  </div>
+  <div id="soft-half" class="price-panel reveal d3" style="display:none">
+    <table class="price-table">
+      <thead><tr><th>数量</th><th>シート単価（税別）</th><th>概算合計（税別）</th></tr></thead>
+      <tbody>
+        <tr><td>6,000個</td><td class="highlight">@232円</td><td>約139万円〜</td></tr>
+        <tr><td>10,000個</td><td class="highlight">@190円</td><td>約190万円〜</td></tr>
+        <tr><td>30,000個</td><td class="highlight">@164円</td><td>約492万円〜</td></tr>
+        <tr><td>50,000個</td><td class="highlight">@139円</td><td>約695万円〜</td></tr>
+        <tr><td>100,000個</td><td class="highlight">@109円</td><td>約1,090万円〜</td></tr>
+      </tbody>
+    </table>
+    <p class="price-note">※版代込 / ※量産前サンプル代込（1回）<br>※<span>初回制作費用 別途180,000円 / リピート時 別途88,000円</span>（仮価格・要確認）<br>※上記はすべて参考価格です。正式なお見積もりはお問い合わせください。</p>
   </div>
 </div></section>
 
+<!-- FAQ -->
 <section class="sec" id="faq"><div class="si">
-  <div class="lp reveal">❓ FAQ</div>
-  <h2 class="reveal d1x">よくあるご質問</h2>
-  <div class="fl reveal d2x">
-    <div class="fi2"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">どこで購入できますか？</div></div><div class="far2">▼</div></div><div class="fa2">販売チャネルは現在準備中です。オンラインストア・店舗販売ともに展開予定です。最新情報は公式SNSまたは本サイトのNEWSよりご確認ください。</div></div>
-    <div class="fi2"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">ランダムパックですか？中身は選べますか？</div></div><div class="far2">▼</div></div><div class="fa2">基本的にはランダムパック形式を予定しています。どのキャラクターが入っているかはお楽しみ！シート販売（全種セット）も一部展開予定です。</div></div>
-    <div class="fi2"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">シールのサイズはどれくらいですか？</div></div><div class="far2">▼</div></div><div class="fa2">ひとつひとつのシールは約1〜4cm程度を予定しています。手帳や文具に貼りやすいサイズ感に設計しています。</div></div>
-    <div class="fi2"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">対象年齢はありますか？</div></div><div class="far2">▼</div></div><div class="fa2">子どもから大人まで幅広くお楽しみいただけるよう設計しています。小さなお子様がご使用の際は保護者の方と一緒にご使用ください。</div></div>
-    <div class="fi2"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">卸売・取扱店舗のご相談はできますか？</div></div><div class="far2">▼</div></div><div class="fa2">卸売・取扱に関するご相談はお問い合わせフォームよりお気軽にご連絡ください。担当者より折り返しご連絡いたします。</div></div>
+  <div class="label reveal">FAQ</div>
+  <h2 class="reveal d1">よくある<em>ご質問</em></h2>
+  <div class="faq-list reveal d2">
+    <div class="faq-cat">製品について</div>
+    <div class="fi"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">ボンボンドロップシールとはどんなシールですか？</div></div><div class="farr">▼</div></div><div class="fa">透明樹脂で表面を盛り上げた「ぷっくり立体シール」のオリジナル製作サービスです。キャンディのようなツヤ感と立体感が特徴で、ノベルティ・物販・推し活グッズとして幅広くご活用いただけます。</div></div>
+    <div class="fi"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">硬質タイプと軟質タイプの違いは？</div></div><div class="farr">▼</div></div><div class="fa">硬質タイプは樹脂が入っておりしっかりとした立体感と重厚なツヤが特徴です。軟質タイプは樹脂を使用しない分、軽量でコストを抑えた仕上がりになります。用途・ご予算に応じてお選びください。</div></div>
+    <div class="faq-cat">ロット・納期</div>
+    <div class="fi"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">最低ロットは何枚からですか？</div></div><div class="farr">▼</div></div><div class="fa">3,000シートからとなります。「3,000個」はシールの数ではなく、シートの数です。1シートの中に複数のシールが配置されます。</div></div>
+    <div class="fi"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">納期はどれくらいかかりますか？</div></div><div class="farr">▼</div></div><div class="fa">サンプル約25日、量産45〜60日程度です（中国旧正月期間を除く）。繁忙期はスケジュールが前後する場合がありますので、お早めのご相談をおすすめします。</div></div>
+    <div class="fi"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">複数種類のシートを作りたい場合は？</div></div><div class="farr">▼</div></div><div class="fa">1シートの最低ロットは3,000枚〜となります。3種展開の場合は合計9,000シート〜が必要です。</div></div>
+    <div class="faq-cat">データ・入稿</div>
+    <div class="fi"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">データがなくても製作できますか？</div></div><div class="farr">▼</div></div><div class="fa">素材（写真やイラスト等）をいただければデータ作成が可能です（別途40,000円・4〜5日程度）。また独自開発の入稿テンプレートを提供しますので、初めての方でもスムーズに入稿できます。</div></div>
+    <div class="fi"><div class="fq" onclick="tf(this)"><div class="fql"><div class="fqi">Q</div><div class="fqt">サンプルは確認できますか？</div></div><div class="farr">▼</div></div><div class="fa">校正1回込みの価格となっております。量産前にサンプルで透明感・立体感・色味をご確認いただけます。再校正が必要な場合は別途費用が発生します。</div></div>
   </div>
 </div></section>
 
+<!-- CTA -->
 <section id="cta">
-  <div class="cblobs"><div class="cb cb1"></div><div class="cb cb2"></div><div class="cb cb3"></div></div>
-  <h2 class="ctt reveal">あなたの日常に、<br><span>色を足そう。</span></h2>
-  <p class="csub reveal d1x">パレットドロップシールの最新情報・発売情報はこちらから。<br>卸売・コラボレーション等のご相談もお気軽にどうぞ。</p>
-  <div class="cbtns reveal d2x"><button class="cm">お問い合わせ・最新情報を受け取る</button><button class="cs">← コーポレートサイトへ</button></div>
+  <div class="cta-bg"></div>
+  <h2 class="cta-title reveal">まずはお気軽に<br>ご相談ください。</h2>
+  <p class="cta-sub reveal d1">仕様未確定・数量未定の段階でも構いません。<br>用途とご要望をお聞かせいただければ、最適なプランをご提案します。</p>
+  <p class="cta-note reveal d2">✉ 通常2営業日以内にご返信します</p>
+  <div class="cta-form reveal d2">
+    <input class="cta-input" type="text" placeholder="会社名・お名前">
+    <input class="cta-input" type="email" placeholder="メールアドレス">
+    <button class="cta-btn">無料で相談する →</button>
+  </div>
+  <div class="cta-items reveal d3">
+    <div class="cta-item"><div class="cta-check">✓</div>相談・見積もり無料</div>
+    <div class="cta-item"><div class="cta-check">✓</div>仕様未確定でもOK</div>
+    <div class="cta-item"><div class="cta-check">✓</div>入稿テンプレート無料提供</div>
+    <div class="cta-item"><div class="cta-check">✓</div>サンプル確認あり</div>
+  </div>
 </section>
 
 <footer>
-  <div class="fl2">PALETTE PRODUCTS</div>
-  <div class="fs2">パレットプロダクツカンパニー — Drop Seals</div>
-  <ul><li><a href="#">プライバシーポリシー</a></li><li><a href="#">利用規約</a></li><li><a href="#">お問い合わせ</a></li><li><a href="#">コーポレートサイト</a></li></ul>
-  <div class="fdots"><div class="fdot" style="background:#F4A7C0;"></div><div class="fdot" style="background:#A8DEC8;"></div><div class="fdot" style="background:#F9E46A;"></div><div class="fdot" style="background:#C8AADC;"></div><div class="fdot" style="background:#A8D8F0;"></div></div>
-  <div class="fcp">© 2025 Palette Products Company.</div>
+  <div>
+    <div class="fl2">PALETTE PRODUCTS</div>
+    <div class="fs2">パレットプロダクツカンパニー</div>
+    <p class="ftag">ぷっくり立体シールのオリジナル製作・OEM製造サービス。ノベルティ・物販・推し活グッズまで幅広く対応。</p>
+  </div>
+  <div>
+    <div class="fc-t">Service</div>
+    <ul>
+      <li><a href="#what">ボンボンドロップシールとは</a></li>
+      <li><a href="#reasons">選ばれる理由</a></li>
+      <li><a href="#spec">仕様・加工オプション</a></li>
+      <li><a href="#flow">製作の流れ</a></li>
+      <li><a href="#price">料金表</a></li>
+    </ul>
+  </div>
+  <div>
+    <div class="fc-t">Company</div>
+    <ul>
+      <li><a href="#">コーポレートサイト</a></li>
+      <li><a href="#">プライバシーポリシー</a></li>
+      <li><a href="#">特定商取引法に基づく表記</a></li>
+      <li><a href="#faq">よくあるご質問</a></li>
+      <li><a href="#cta">お問い合わせ</a></li>
+    </ul>
+  </div>
+  <div class="footer-bottom">
+    <span class="fcp">© 2025 Palette Products Company. All rights reserved.</span>
+    <div class="fdots">
+      <div class="fdot" style="background:#F4A7C0;"></div>
+      <div class="fdot" style="background:#A8DEC8;"></div>
+      <div class="fdot" style="background:#F9E46A;"></div>
+      <div class="fdot" style="background:#C8AADC;"></div>
+    </div>
+  </div>
 </footer>
 
 <script>
-const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');});},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');});},{threshold:.08,rootMargin:'0px 0px -32px 0px'});
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
-function tf(el){const i=el.parentElement;const o=i.classList.contains('open');document.querySelectorAll('.fi2').forEach(x=>x.classList.remove('open'));if(!o)i.classList.add('open');}
+function tf(el){const i=el.parentElement;const o=i.classList.contains('open');document.querySelectorAll('.fi').forEach(x=>x.classList.remove('open'));if(!o)i.classList.add('open');}
+function switchPrice(id,tab){document.querySelectorAll('.price-panel').forEach(p=>p.style.display='none');document.getElementById(id).style.display='block';document.querySelectorAll('.ptab').forEach(t=>t.classList.remove('active'));tab.classList.add('active');}
 </script>
+</body>
+</html>
